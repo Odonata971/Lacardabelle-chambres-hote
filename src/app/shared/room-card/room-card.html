@@ -1,0 +1,11 @@
+<article class="room-card">
+  <a class="room-image" [routerLink]="['/hebergements', accommodation().slug]">
+    <img [ngSrc]="accommodation().image" [alt]="accommodation().alt" width="1200" height="800" />
+  </a>
+  <div class="room-content">
+    <p class="eyebrow">{{ accommodation().kind }}</p>
+    <h3>{{ accommodation().name }}</h3>
+    <p>{{ accommodation().summary }}</p>
+    <div class="room-meta"><span>{{ accommodation().capacity }}</span><a [routerLink]="['/hebergements', accommodation().slug]">Découvrir <span aria-hidden="true">↗</span></a></div>
+  </div>
+</article>
