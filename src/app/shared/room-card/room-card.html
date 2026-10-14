@@ -1,6 +1,6 @@
 <article class="room-card">
-  <a class="room-image" [routerLink]="['/hebergements', accommodation().slug]">
-    <img [ngSrc]="accommodation().image" [alt]="accommodation().alt" width="1200" height="800" />
+  <a [routerLink]="['/hebergements', accommodation().slug]" class="room-image">
+    <img [alt]="accommodation().alt" [ngSrc]="accommodation().image" height="800" width="1200" />
   </a>
   <div class="room-content">
     <p class="eyebrow">{{ accommodation().kind }}</p>

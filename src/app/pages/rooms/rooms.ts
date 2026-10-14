@@ -2,7 +2,7 @@ import { Component, inject } from '@angular/core';
 import { NgOptimizedImage } from '@angular/common';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { RoomCard } from '../../shared/room-card/room-card';
-import { accommodations, Accommodation } from '../../shared/site-data';
+import { Accommodation, accommodations } from '../../shared/site-data';
 
 @Component({
   selector: 'app-rooms',

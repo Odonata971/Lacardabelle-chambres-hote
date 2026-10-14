@@ -11,8 +11,14 @@ export class Contact {
   submitted = false;
   readonly contactForm = new FormGroup({
     name: new FormControl('', { nonNullable: true, validators: [Validators.required] }),
-    email: new FormControl('', { nonNullable: true, validators: [Validators.required, Validators.email] }),
-    message: new FormControl('', { nonNullable: true, validators: [Validators.required, Validators.minLength(20)] }),
+    email: new FormControl('', {
+      nonNullable: true,
+      validators: [Validators.required, Validators.email],
+    }),
+    message: new FormControl('', {
+      nonNullable: true,
+      validators: [Validators.required, Validators.minLength(20)],
+    }),
   });
 
   submit(): void {

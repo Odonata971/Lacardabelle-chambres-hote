@@ -5,8 +5,8 @@
       <p>{{ accommodation.summary }}</p></div>
   </section>
   <section class="detail section shell">
-    <div class="detail-image"><img [ngSrc]="accommodation.image" [alt]="accommodation.alt" width="1200" height="800"
-                                   priority /></div>
+    <div class="detail-image"><img [alt]="accommodation.alt" [ngSrc]="accommodation.image" height="800" priority
+                                   width="1200" /></div>
     <div class="detail-copy"><p>{{ accommodation.description }}</p>
       <ul class="feature-list">@for (feature of accommodation.features; track feature) {
         <li>{{ feature }}</li>

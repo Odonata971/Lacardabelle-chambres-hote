@@ -1,21 +1,21 @@
 <header class="site-header">
   <div class="shell header-inner">
-    <a class="brand" routerLink="/" (click)="closeMenu()" aria-label="Lacardabelle, retour à l'accueil">
+    <a (click)="closeMenu()" aria-label="Lacardabelle, retour à l'accueil" class="brand" routerLink="/">
       <span class="brand-mark">L</span>
       <span><strong>Lacardabelle</strong><small>Chambres d’hôtes en Aveyron</small></span>
     </a>
-    <button class="menu-toggle" type="button" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen"
-            aria-controls="main-navigation">
+    <button (click)="toggleMenu()" [attr.aria-expanded]="menuOpen" aria-controls="main-navigation" class="menu-toggle"
+            type="button">
       <span class="visually-hidden">Ouvrir le menu</span>
       <span aria-hidden="true">☰</span>
     </button>
-    <nav id="main-navigation" class="main-nav" [class.is-open]="menuOpen" aria-label="Navigation principale">
-      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="closeMenu()">Accueil</a>
-      <a routerLink="/hebergements" routerLinkActive="active" (click)="closeMenu()">Hébergements</a>
-      <a routerLink="/galerie" routerLinkActive="active" (click)="closeMenu()">Galerie</a>
-      <a routerLink="/region" routerLinkActive="active" (click)="closeMenu()">La région</a>
-      <a routerLink="/tarifs" routerLinkActive="active" (click)="closeMenu()">Tarifs</a>
-      <a class="nav-cta" routerLink="/contact" (click)="closeMenu()">Nous contacter</a>
+    <nav [class.is-open]="menuOpen" aria-label="Navigation principale" class="main-nav" id="main-navigation">
+      <a (click)="closeMenu()" [routerLinkActiveOptions]="{ exact: true }" routerLink="/" routerLinkActive="active">Accueil</a>
+      <a (click)="closeMenu()" routerLink="/hebergements" routerLinkActive="active">Hébergements</a>
+      <a (click)="closeMenu()" routerLink="/galerie" routerLinkActive="active">Galerie</a>
+      <a (click)="closeMenu()" routerLink="/region" routerLinkActive="active">La région</a>
+      <a (click)="closeMenu()" routerLink="/tarifs" routerLinkActive="active">Tarifs</a>
+      <a (click)="closeMenu()" class="nav-cta" routerLink="/contact">Nous contacter</a>
     </nav>
   </div>
 </header>
