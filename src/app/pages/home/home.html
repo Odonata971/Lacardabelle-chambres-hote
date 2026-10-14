@@ -1,11 +1,13 @@
 <section class="hero">
-  <img ngSrc="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=2200&q=90" alt="Maison de caractère dans la campagne" width="2200" height="1300" priority />
+  <img ngSrc="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=2200&q=90"
+       alt="Maison de caractère dans la campagne" width="2200" height="1300" priority />
   <div class="hero-overlay"></div>
   <div class="shell hero-content">
     <p class="eyebrow">Séjourner autrement en Aveyron</p>
     <h1>Le temps de vivre,<br /><em>à votre rythme.</em></h1>
     <p class="hero-intro">Des gîtes et chambres d’hôtes chaleureux, entre nature préservée et villages de caractère.</p>
-    <a class="button button-light" routerLink="/hebergements">Découvrir nos hébergements <span aria-hidden="true">↗</span></a>
+    <a class="button button-light" routerLink="/hebergements">Découvrir nos hébergements <span
+      aria-hidden="true">↗</span></a>
   </div>
 </section>
 
@@ -15,25 +17,48 @@
     <h2>Une maison ouverte sur les beaux jours.</h2>
   </div>
   <div class="intro-text">
-    <p>À Lacardabelle, nous aimons les matins tranquilles, les longues tablées et les conseils partagés autour d’un café. Nous vous accueillons dans un écrin simple et sincère pour découvrir l’Aveyron autrement.</p>
+    <p>À Lacardabelle, nous aimons les matins tranquilles, les longues tablées et les conseils partagés autour d’un
+      café. Nous vous accueillons dans un écrin simple et sincère pour découvrir l’Aveyron autrement.</p>
     <a class="text-link" routerLink="/region">Faire connaissance avec la région <span aria-hidden="true">→</span></a>
   </div>
 </section>
 
 <section class="accommodations section section-soft">
   <div class="shell">
-    <div class="section-heading"><div><p class="eyebrow">Nos adresses</p><h2>Choisissez votre parenthèse.</h2></div><a class="text-link" routerLink="/hebergements">Voir tous les hébergements <span aria-hidden="true">→</span></a></div>
-    <div class="room-grid">@for (accommodation of accommodations; track accommodation.slug) { <app-room-card [accommodation]="accommodation" /> }</div>
+    <div class="section-heading">
+      <div><p class="eyebrow">Nos adresses</p>
+        <h2>Choisissez votre parenthèse.</h2></div>
+      <a class="text-link" routerLink="/hebergements">Voir tous les hébergements <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="room-grid">@for (accommodation of accommodations; track accommodation.slug) {
+      <app-room-card [accommodation]="accommodation" />
+    }</div>
   </div>
 </section>
 
 <section class="promise section shell">
-  <div class="promise-image"><img ngSrc="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85" alt="Salon chaleureux avec vue sur la nature" width="1200" height="900" /></div>
-  <div class="promise-copy"><p class="eyebrow">Ici, tout simplement</p><h2>Des souvenirs avant tout.</h2><p>Un accueil attentif, des espaces confortables et la liberté de composer vos journées. Farniente dans le jardin ou échappée belle : vous êtes au bon endroit.</p><a class="button button-dark" routerLink="/contact">Préparer votre séjour</a></div>
+  <div class="promise-image"><img
+    ngSrc="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85"
+    alt="Salon chaleureux avec vue sur la nature" width="1200" height="900" /></div>
+  <div class="promise-copy"><p class="eyebrow">Ici, tout simplement</p>
+    <h2>Des souvenirs avant tout.</h2>
+    <p>Un accueil attentif, des espaces confortables et la liberté de composer vos journées. Farniente dans le jardin ou
+      échappée belle : vous êtes au bon endroit.</p><a class="button button-dark" routerLink="/contact">Préparer votre
+      séjour</a></div>
 </section>
 
 <section class="events section section-dark">
-  <div class="shell"><p class="eyebrow">À découvrir autour de nous</p><h2>Le meilleur de l’Aveyron<br /><em>à portée de chemin.</em></h2><div class="event-grid">@for (event of events; track event.title) { <article><span class="event-number">0{{ $index + 1 }}</span><h3>{{ event.title }}</h3><p>{{ event.text }}</p></article> }</div><a class="button button-light" routerLink="/region">Explorer la région</a></div>
+  <div class="shell"><p class="eyebrow">À découvrir autour de nous</p>
+    <h2>Le meilleur de l’Aveyron<br /><em>à portée de chemin.</em></h2>
+    <div class="event-grid">@for (event of events; track event.title) {
+      <article><span class="event-number">0{{ $index + 1 }}</span>
+        <h3>{{ event.title }}</h3>
+        <p>{{ event.text }}</p></article>
+    }</div>
+    <a class="button button-light" routerLink="/region">Explorer la région</a></div>
 </section>
 
-<section class="final-cta section shell"><p class="eyebrow">On vous attend</p><h2>Et si votre prochaine escapade<br /><em>commençait ici ?</em></h2><a class="button button-dark" routerLink="/contact">Nous écrire</a></section>
+<section class="final-cta section shell"><p class="eyebrow">On vous attend</p>
+  <h2>Et si votre prochaine escapade<br /><em>commençait ici ?</em></h2><a class="button button-dark"
+                                                                           routerLink="/contact">Nous écrire</a>
+</section>

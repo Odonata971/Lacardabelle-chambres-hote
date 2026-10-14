@@ -1,7 +1,28 @@
 @if (selected; as accommodation) {
-  <section class="page-hero compact"><div class="shell"><p class="eyebrow">{{ accommodation.kind }}</p><h1>{{ accommodation.name }}</h1><p>{{ accommodation.summary }}</p></div></section>
-  <section class="detail section shell"><div class="detail-image"><img [ngSrc]="accommodation.image" [alt]="accommodation.alt" width="1200" height="800" priority /></div><div class="detail-copy"><p>{{ accommodation.description }}</p><ul class="feature-list">@for (feature of accommodation.features; track feature) { <li>{{ feature }}</li> }</ul><p class="detail-capacity">{{ accommodation.capacity }}</p><a class="button button-dark" routerLink="/contact">Demander les disponibilités</a></div></section>
+  <section class="page-hero compact">
+    <div class="shell"><p class="eyebrow">{{ accommodation.kind }}</p>
+      <h1>{{ accommodation.name }}</h1>
+      <p>{{ accommodation.summary }}</p></div>
+  </section>
+  <section class="detail section shell">
+    <div class="detail-image"><img [ngSrc]="accommodation.image" [alt]="accommodation.alt" width="1200" height="800"
+                                   priority /></div>
+    <div class="detail-copy"><p>{{ accommodation.description }}</p>
+      <ul class="feature-list">@for (feature of accommodation.features; track feature) {
+        <li>{{ feature }}</li>
+      }</ul>
+      <p class="detail-capacity">{{ accommodation.capacity }}</p><a class="button button-dark" routerLink="/contact">Demander
+        les disponibilités</a></div>
+  </section>
 } @else {
-  <section class="page-hero"><div class="shell"><p class="eyebrow">Nos adresses en Aveyron</p><h1>Des lieux pour se sentir chez soi.</h1><p>Choisissez l’ambiance qui vous ressemble et laissez-nous vous guider.</p></div></section>
-  <section class="section shell"><div class="room-grid">@for (accommodation of accommodations; track accommodation.slug) { <app-room-card [accommodation]="accommodation" /> }</div></section>
+  <section class="page-hero">
+    <div class="shell"><p class="eyebrow">Nos adresses en Aveyron</p>
+      <h1>Des lieux pour se sentir chez soi.</h1>
+      <p>Choisissez l’ambiance qui vous ressemble et laissez-nous vous guider.</p></div>
+  </section>
+  <section class="section shell">
+    <div class="room-grid">@for (accommodation of accommodations; track accommodation.slug) {
+      <app-room-card [accommodation]="accommodation" />
+    }</div>
+  </section>
 }

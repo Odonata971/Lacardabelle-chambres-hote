@@ -1,3 +1,18 @@
-<section class="page-hero"><div class="shell"><p class="eyebrow">Entre patrimoine et nature</p><h1>L’Aveyron se découvre<br /><em>à votre rythme.</em></h1></div></section>
-<section class="section shell region-layout"><div><p class="eyebrow">La région</p><h2>Un territoire généreux, à vivre pleinement.</h2></div><div><p>Depuis Lacardabelle, les découvertes se suivent sans jamais se ressembler. Prenez le temps d’arpenter les ruelles de nos villages, de goûter les produits du terroir et de vous laisser surprendre par les paysages.</p><a class="button button-dark" routerLink="/contact">Nous demander conseil</a></div></section>
-<section class="section section-soft"><div class="shell highlight-grid">@for (highlight of regionHighlights; track highlight.title) { <article><span class="event-number">0{{ $index + 1 }}</span><h3>{{ highlight.title }}</h3><p>{{ highlight.text }}</p></article> }</div></section>
+<section class="page-hero">
+  <div class="shell"><p class="eyebrow">Entre patrimoine et nature</p>
+    <h1>L’Aveyron se découvre<br /><em>à votre rythme.</em></h1></div>
+</section>
+<section class="section shell region-layout">
+  <div><p class="eyebrow">La région</p>
+    <h2>Un territoire généreux, à vivre pleinement.</h2></div>
+  <div><p>Depuis Lacardabelle, les découvertes se suivent sans jamais se ressembler. Prenez le temps d’arpenter les
+    ruelles de nos villages, de goûter les produits du terroir et de vous laisser surprendre par les paysages.</p><a
+    class="button button-dark" routerLink="/contact">Nous demander conseil</a></div>
+</section>
+<section class="section section-soft">
+  <div class="shell highlight-grid">@for (highlight of regionHighlights; track highlight.title) {
+    <article><span class="event-number">0{{ $index + 1 }}</span>
+      <h3>{{ highlight.title }}</h3>
+      <p>{{ highlight.text }}</p></article>
+  }</div>
+</section>
