@@ -1,0 +1,22 @@
+.region-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+}
+
+.region-layout > div:last-child {
+  max-width: 460px;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.region-layout .button {
+  margin-top: 1rem;
+}
+
+@media (max-width: 800px) {
+  .region-layout {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
