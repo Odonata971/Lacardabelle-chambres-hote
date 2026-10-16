@@ -16,41 +16,41 @@ export const accommodations: Accommodation[] = [
     name: 'Les Coquelicots',
     kind: 'Gîte à Maymac',
     summary:
-      'Une maison de caractère pour se retrouver au calme, au cœur de la campagne aveyronnaise.',
+      'Un gîte confortable pour 6 personnes, idéal pour se retrouver au calme, au cœur de la campagne aveyronnaise.',
     description:
-      'Les Coquelicots offre un cadre lumineux et convivial pour profiter du paysage, des chemins de randonnée et des villages de caractère.',
-    capacity: 'Jusqu’à 6 personnes',
+      'Les Coquelicots offre un cadre convivial pour profiter du paysage, des chemins de randonnée et des villages de caractère.',
+    capacity: '6 personnes',
     image:
       'https://images.unsplash.com/photo-1601918774946-25832a4be0d6?auto=format&fit=crop&w=1200&q=85',
     alt: 'Maison en pierre entourée de verdure',
-    features: ['3 chambres', 'Cuisine équipée', 'Jardin privé'],
+    features: ['2 chambres', 'Cuisine équipée', 'Jardin privé'],
   },
   {
     slug: 'paradis-des-oiseaux',
     name: 'Le Paradis des Oiseaux',
     kind: 'Gîte à Maymac',
-    summary: 'Un cocon paisible ouvert sur la nature, idéal pour ralentir et respirer.',
+    summary: 'Un gîte pour 6 personnes, ouvert sur la nature, idéal pour ralentir et respirer.',
     description:
-      'Cette adresse pleine de charme mêle confort contemporain et authenticité, avec une vue douce sur les paysages du Rouergue.',
-    capacity: 'Jusqu’à 4 personnes',
+      'Cette adresse pleine de charme mêle confort et authenticité, avec une vue douce sur les paysages du Rouergue.',
+    capacity: '6 personnes',
     image:
       'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=85',
     alt: 'Façade d’une maison de campagne',
-    features: ['2 chambres', 'Terrasse', 'Vue campagne'],
+    features: ['3 chambres', 'Terrasse', 'Vue campagne'],
   },
   {
-    slug: 'gite-rodez',
-    name: 'Gîte Rodez',
-    kind: 'Gîte près de Rodez',
+    slug: 'chambres-hotes',
+    name: 'Chambres d’hôtes',
+    kind: 'Chambres et table d’hôtes',
     summary:
-      'Le point de départ parfait pour découvrir Rodez, Conques et les grands sites de l’Aveyron.',
+      'Deux chambres pour 2 personnes, avec un accueil intime et convivial au cœur de la campagne.',
     description:
-      'Un hébergement pratique et chaleureux pour alterner visites culturelles, gourmandises locales et escapades en pleine nature.',
-    capacity: 'Jusqu’à 2 personnes',
+      'Notre terrasse et notre salle à manger sont des lieux d’échange où nous vous conseillons visites et adresses. Au petit déjeuner et au repas, découvrez les spécialités régionales : fouace, soleil d’Espalion, farçous, aligot et tripoux.',
+    capacity: '2 chambres de 2 personnes',
     image:
       'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85',
-    alt: 'Intérieur lumineux d’un gîte',
-    features: ['1 chambre', 'Parking privé', 'Proche des commerces'],
+    alt: 'Chambre lumineuse dans une maison d’hôtes',
+    features: ['Lit 160', 'Deux lits 90', 'Table d’hôtes'],
   },
 ];
 
@@ -71,12 +71,23 @@ export const regionHighlights = [
 
 export const events = [
   {
-    title: 'Marché aux bestiaux de Laissac',
-    text: 'Une visite étonnante, au plus près des traditions locales.',
+    title: 'ROC Laissagais',
+    text: 'Un rendez-vous sportif incontournable au début du mois de juin.',
   },
-  { title: 'Rallye du Rouergue', text: 'Le rendez-vous automobile incontournable des passionnés.' },
   {
-    title: 'Fêtes et marchés de producteurs',
-    text: 'Des rencontres gourmandes pour goûter l’Aveyron authentique.',
+    title: 'Trans Aubrac',
+    text: 'Une belle occasion de découvrir les paysages de l’Aubrac au printemps.',
+  },
+  {
+    title: 'International de pétanque d’Espalion',
+    text: 'Un événement convivial à vivre à quelques kilomètres de chez nous.',
+  },
+  {
+    title: 'Rallye du Rouergue',
+    text: 'Le rendez-vous automobile incontournable des passionnés.',
+  },
+  {
+    title: 'Marché aux bestiaux de Laissac',
+    text: 'Une visite étonnante, au plus près des traditions locales et du monde agricole.',
   },
 ];

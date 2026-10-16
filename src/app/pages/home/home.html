@@ -1,11 +1,25 @@
 <section class="hero">
-  <img alt="Maison de caractère dans la campagne"
-       height="1300" ngSrc="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=2200&q=90" priority width="2200" />
+  <div class="hero-carousel" aria-label="Photos de la maison et des hébergements" aria-live="polite">
+    @for (photo of photos; track photo.src) {
+      <img [alt]="photo.alt" [class.is-active]="$index === activePhoto()" [ngSrc]="photo.src"
+           width="2200" height="1300" />
+    }
+    <div class="carousel-controls">
+      <button aria-label="Photo précédente" class="carousel-arrow" type="button" (click)="previousPhoto()">←</button>
+      <div class="carousel-dots" role="tablist" aria-label="Choisir une photo">
+        @for (photo of photos; track photo.src) {
+          <button [attr.aria-label]="'Afficher la photo ' + ($index + 1)" [attr.aria-selected]="$index === activePhoto()"
+                  [class.is-active]="$index === activePhoto()" role="tab" type="button" (click)="selectPhoto($index)"></button>
+        }
+      </div>
+      <button aria-label="Photo suivante" class="carousel-arrow" type="button" (click)="nextPhoto()">→</button>
+    </div>
+  </div>
   <div class="hero-overlay"></div>
   <div class="shell hero-content">
-    <p class="eyebrow">Séjourner autrement en Aveyron</p>
-    <h1>Le temps de vivre,<br /><em>à votre rythme.</em></h1>
-    <p class="hero-intro">Des gîtes et chambres d’hôtes chaleureux, entre nature préservée et villages de caractère.</p>
+    <p class="eyebrow">Bienvenue chez nous</p>
+    <h1>Le temps de vivre,<br /><em>à la campagne.</em></h1>
+    <p class="hero-intro">Dans notre maison familiale, entre Laissac et Cruéjouls, calme et tranquillité sont les maîtres mots.</p>
     <a class="button button-light" routerLink="/hebergements">Découvrir nos hébergements <span
       aria-hidden="true">↗</span></a>
   </div>
@@ -14,11 +28,11 @@
 <section class="intro section shell">
   <div class="intro-copy">
     <p class="eyebrow">Bienvenue chez nous</p>
-    <h2>Une maison ouverte sur les beaux jours.</h2>
+    <h2>Une maison familiale au cœur d’un petit hameau agricole.</h2>
   </div>
   <div class="intro-text">
-    <p>À Lacardabelle, nous aimons les matins tranquilles, les longues tablées et les conseils partagés autour d’un
-      café. Nous vous accueillons dans un écrin simple et sincère pour découvrir l’Aveyron autrement.</p>
+    <p>Nous vous proposons deux gîtes à la campagne ainsi que des chambres et une table d’hôtes. En famille ou entre amis,
+      choisissez un gîte bien équipé, ou profitez en chambre d’hôtes d’un accueil qui conjugue intimité et convivialité.</p>
     <a class="text-link" routerLink="/region">Faire connaissance avec la région <span aria-hidden="true">→</span></a>
   </div>
 </section>
@@ -27,7 +41,7 @@
   <div class="shell">
     <div class="section-heading">
       <div><p class="eyebrow">Nos adresses</p>
-        <h2>Choisissez votre parenthèse.</h2></div>
+        <h2>Choisissez votre façon de séjourner.</h2></div>
       <a class="text-link" routerLink="/hebergements">Voir tous les hébergements <span aria-hidden="true">→</span></a>
     </div>
     <div class="room-grid">@for (accommodation of accommodations; track accommodation.slug) {
@@ -41,15 +55,15 @@
     alt="Salon chaleureux avec vue sur la nature"
     height="900" ngSrc="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85" width="1200" /></div>
   <div class="promise-copy"><p class="eyebrow">Ici, tout simplement</p>
-    <h2>Des souvenirs avant tout.</h2>
-    <p>Un accueil attentif, des espaces confortables et la liberté de composer vos journées. Farniente dans le jardin ou
-      échappée belle : vous êtes au bon endroit.</p><a class="button button-dark" routerLink="/contact">Préparer votre
+    <h2>Une table ouverte sur les saveurs de l’Aveyron.</h2>
+    <p>Notre terrasse vous invite à apprécier le paysage, le temps d’un petit déjeuner ou d’une soirée. Dans la salle à
+      manger, nous vous ferons découvrir les spécialités régionales et partagerons nos conseils pour agrémenter votre séjour.</p><a class="button button-dark" routerLink="/contact">Préparer votre
       séjour</a></div>
 </section>
 
 <section class="events section section-dark">
-  <div class="shell"><p class="eyebrow">À découvrir autour de nous</p>
-    <h2>Le meilleur de l’Aveyron<br /><em>à portée de chemin.</em></h2>
+  <div class="shell"><p class="eyebrow">Les événements près de chez nous</p>
+    <h2>Vivre l’Aveyron<br /><em>au fil des saisons.</em></h2>
     <div class="event-grid">@for (event of events; track event.title) {
       <article><span class="event-number">0{{ $index + 1 }}</span>
         <h3>{{ event.title }}</h3>
